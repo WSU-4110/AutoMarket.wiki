@@ -18,16 +18,23 @@ All members of Auto Market met on 9/28/2023 to talk about what needs to be accom
 
 ## Tasks
 
-1. Ali Alsalman
+Ali Alsalman:
 * Work on setting up firebase with the project -> FR9
 * Work on signup page that will allow users to enter information to register an account -> FR1
 * Work on Login page that will allow users to enter their information to authenticate -> FR1
 * Work on Login and signup page UI -> NFR3
-2. Mohammad-Reza Ghoddoussi
+
+Mohammad-Reza Ghoddoussi:
 * Backend functionality for homepage connecting to other pages
 * UI for the homepage -> NFR3
-3. Omer Mohammed
+
+Omer Mohammed:
 * Work on designing the project footer -> FR15
 * Work on designing homepage UI -> NFR3
-4. Usman Saiyed
+
+Usman Saiyed:
 * Reseach on designing cart page -> FR4
+
+Ashraf Saadeh:
+* Reseach on designing profile page -> FR2
+
