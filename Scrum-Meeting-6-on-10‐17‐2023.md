@@ -3,7 +3,7 @@
 * Ali enhanced the sign up and sign in pages
 * Ali created a base profile page
 * Ali implementated car parts saving to database
-* Omer and Reza began designing a Sign up page
+* Omer and Reza began enhancing the sign up page UI
 ## What will we accomplish next week:
 * Finish Implementation of the search bar
 * Continue adding more front end skeletons
