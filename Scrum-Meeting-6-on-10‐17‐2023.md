@@ -1,6 +1,6 @@
 ## Meeting Details
 ## What we did in the previous week:
-* Ali enhaced the sign up and sign in pages
+* Ali enhanced the sign up and sign in pages
 * Ali created a base profile page
 * Omer and Reza began designing a Sign up page
 ## What will we accomplish next week:
