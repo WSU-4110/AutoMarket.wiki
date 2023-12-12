@@ -1,7 +1,7 @@
 ## Meeting Details
 ## What we did in the previous week:
 * Ali Finished up the Sign in and Sign up pages -> FR1
-* Omer and reza finishing up enchancing the homepage and footer 
+* Omer and reza finishing up enchancing the homepage and footer FR->15
 ## What will we accomplish next week:
 * Omer and Reza will begin working on the skeleton for the profile page
 * Ali will continue working on the back end and the database
