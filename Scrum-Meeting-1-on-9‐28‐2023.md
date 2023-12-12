@@ -10,5 +10,5 @@ What we did in the previous week:
 ## What will we accomplish next week:
 * Get firebase ready
 * Begin making our front page and brainstorming other page designs
-Is there anything blocking our progress?
+## Is there anything blocking our progress?
 * Nothing is blocking our progress currently
