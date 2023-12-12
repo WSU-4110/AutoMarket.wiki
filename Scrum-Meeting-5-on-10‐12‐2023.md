@@ -5,7 +5,7 @@
 * Omar prepared a basic search-engine -> FR8
 ## What will we accomplish next week:
 * Continued progress on front end pages
-* Finish implementation of the search bar
+* Ali will being work on implmenting parts saving to the database -> FR9
 * Begin looking into connecting the front end and the database through back end coding
 ## Is there anything blocking our progress?
 * Discussed with group members regarding their contributions
