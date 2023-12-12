@@ -4,7 +4,7 @@
 * Omer and reza finishing up enchancing the homepage and footer FR->15
 * Ali created base profile page and connected to header dropdown -> FR2/FR11/FR3
 ## What will we accomplish next week:
-* Omer and Reza will begin working on the skeleton for the profile page
+* Omer and Reza will begin working on the UI for the profile page
 * Ali will continue working on the database and header functionality -> FR11/FR3
 ## Is there anything blocking our progress?
 * Omar is still not present
