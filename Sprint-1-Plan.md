@@ -33,8 +33,8 @@ Omer Mohammed:
 * Work on designing homepage UI -> NFR3
 
 Usman Saiyed:
-* Reseach on designing cart page -> FR4
+* Reseach on designing and working on cart page -> FR4
 
 Ashraf Saadeh:
-* Reseach on designing profile page -> FR2
+* Reseach on designing and working on profile page -> FR2
 
