@@ -5,8 +5,7 @@
 * [Backlog for Sprint 2](https://github.com/WSU-4110/AutoMarket/wiki/Backlog-for-Sprint-2)
 * [Backlog for Sprint 3](https://github.com/WSU-4110/AutoMarket/wiki/Backlog-for-Sprint-3)
 ## Scrum Meetings
-[Scrum Meeting 1 on 9‐28‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-1-on-9%E2%80%9028%E2%80%902023)
-
+* [Scrum Meeting 1 on 9‐28‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-1-on-9%E2%80%9028%E2%80%902023)
 * [Scrum Meeting 2 on 10‐3‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-2-on-10%E2%80%903%E2%80%902023)
 * [Scrum Meeting 3 on 10‐5‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-3-on-10%E2%80%905%E2%80%902023)
 * [Scrum Meeting 4 on 10‐10‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-4-on-10%E2%80%9010%E2%80%902023)
