@@ -1,4 +1,4 @@
-### Meeting Details
+## Meeting Details
 ## What we did in the previous week:
 * Ali Began setting up Firebase
 * Omer and Reza started working on the front page
