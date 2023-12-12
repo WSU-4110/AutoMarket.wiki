@@ -1,7 +1,7 @@
 ## Meeting Details
 ## What we did in the previous week:
 * Reza and Omer have Finished working on the major parts of the front end css, as well as finished working on the Buyers Page, and Cart 
-* Ali has continued to work on the back end
+* Ali worked on some urgen bug fixes to fix the header and profile page
 ## What will we accomplish next week:
 * Finish working on the Front end design
 * Finish the Back end coding
