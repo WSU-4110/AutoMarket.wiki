@@ -1,6 +1,6 @@
 ## Meeting Details
 ## What we did in the previous week:
-* Ali enhanced the sign up and sign in pages
+* Ali enhanced the sign up and sign in pages functionality
 * Ali created a base profile page
 * Ali implementated car parts saving to database
 * Omer and Reza began enhancing the sign up page UI
