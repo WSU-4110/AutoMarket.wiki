@@ -1,5 +1,9 @@
 ## Home
 * [Home Page](https://github.com/WSU-4110/AutoMarket/wiki)
+## Sprint Plans
+* [Sprint 1 Plan](https://github.com/WSU-4110/AutoMarket/wiki/Sprint-1-Plan)
+* [Sprint 2 Plan](https://github.com/WSU-4110/AutoMarket/wiki/Sprint-2-Plan)
+* [Sprint 3 Plan](https://github.com/WSU-4110/AutoMarket/wiki/Sprint-3-Plan)
 ## Sprint Backlogs
 * [Backlog for Sprint 1](https://github.com/WSU-4110/AutoMarket/wiki/Backlog-for-Sprint-1)
 * [Backlog for Sprint 2](https://github.com/WSU-4110/AutoMarket/wiki/Backlog-for-Sprint-2)
@@ -7,6 +11,7 @@
 ## Sprint Plans
 * [Sprint 1 Plan](https://github.com/WSU-4110/AutoMarket/wiki/Sprint-1-Plan)
 * [Sprint 2 Plan](https://github.com/WSU-4110/AutoMarket/wiki/Sprint-2-Plan)
+* [Sprint 3 Plan](https://github.com/WSU-4110/AutoMarket/wiki/Sprint-3-Plan)
 ## Scrum Meetings
 * [Scrum Meeting 1 on 9‐28‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-1-on-9%E2%80%9028%E2%80%902023)
 * [Scrum Meeting 2 on 10‐3‐2023](https://github.com/WSU-4110/AutoMarket/wiki/Scrum-Meeting-2-on-10%E2%80%903%E2%80%902023)
