@@ -1,5 +1,5 @@
 ## Home
-[Home Page](https://github.com/WSU-4110/AutoMarket/wiki)
+* [Home Page](https://github.com/WSU-4110/AutoMarket/wiki)
 ## Sprint Backlogs
 * [Backlog for Sprint 1](https://github.com/WSU-4110/AutoMarket/wiki/Backlog-for-Sprint-1)
 * [Backlog for Sprint 2](https://github.com/WSU-4110/AutoMarket/wiki/Backlog-for-Sprint-2)
